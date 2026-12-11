@@ -1,0 +1,10 @@
+﻿{
+  "name": "CSE Course Sentiment Analyzer",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
+    }
+  },
+  "postCreateCommand": "pip install -r requirements.txt"
+}

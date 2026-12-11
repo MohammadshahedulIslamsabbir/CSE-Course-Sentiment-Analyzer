@@ -1,0 +1,147 @@
+review_id,course,semester,rating,reviews
+1,Algorithms,Spring 2024,4,Amazing experience in Algorithms. The instructor was supportive and always answered questions.
+2,Digital Logic Design,Spring 2024,4,I loved Digital Logic Design! The teacher explained every concept clearly and the labs were great.
+3,Software Engineering,Spring 2025,5,The Software Engineering lectures were fantastic and the slides were really easy to understand.
+4,Data Structures,Fall 2024,1,I hated Data Structures. The exams were unfair and the teacher never explained anything properly.
+5,Machine Learning,Spring 2024,4,"Machine Learning is my favorite course so far, the lectures were engaging and well organized."
+6,Discrete Mathematics,Spring 2025,2,"Discrete Mathematics was a waste of time, the slides were outdated and the labs were useless."
+9,Operating Systems,Fall 2024,2,"The Operating Systems classes were awful, the pace was too fast and I felt completely lost."
+10,Software Engineering,Fall 2024,1,I hated Software Engineering. The exams were unfair and the teacher never explained anything properly.
+11,Machine Learning,Spring 2024,3,"Machine Learning was an average course. Some topics were fine, some were not."
+12,Operating Systems,Fall 2025,3,Operating Systems has weekly quizzes and one midterm. The workload is moderate.
+13,Discrete Mathematics,Fall 2025,4,Discrete Mathematics was an excellent course. The assignments were practical and very helpful.
+14,Digital Logic Design,Spring 2024,4,Digital Logic Design was an excellent course. The assignments were practical and very helpful.
+15,Algorithms,Fall 2025,5,Algorithms was an excellent course. The assignments were practical and very helpful.
+16,Software Engineering,Spring 2025,4,Great course! I learned a lot in Software Engineering and the projects were fun.
+18,Software Engineering,Fall 2024,2,Worst experience ever in Software Engineering. Too much homework and no support from the instructor.
+19,Database Systems,Fall 2025,5,Database Systems was an excellent course. The assignments were practical and very helpful.
+20,Data Structures,Spring 2024,5,Amazing experience in Data Structures. The instructor was supportive and always answered questions.
+21,Algorithms,Fall 2025,2,Bad grading and rude TAs made Algorithms really stressful.
+23,Computer Networks,Fall 2025,5,The Computer Networks lectures were fantastic and the slides were really easy to understand.
+24,Algorithms,Spring 2024,5,I loved Algorithms! The teacher explained every concept clearly and the labs were great.
+25,Algorithms,Spring 2024,1,Algorithms was terrible. The lectures were boring and the syllabus was too heavy.
+27,Operating Systems,Spring 2025,3,I took Operating Systems in my third year. The exam had two sections and a final project.
+28,Web Programming,Spring 2025,5,"Very happy with Web Programming. Fair exams, helpful TA and a wonderful learning environment."
+30,Discrete Mathematics,Spring 2024,5,I loved Discrete Mathematics! The teacher explained every concept clearly and the labs were great.
+31,Algorithms,Fall 2025,3,The Algorithms course covers the standard syllabus. Class is held twice a week.
+32,Data Structures,Fall 2025,5,I loved Data Structures! The teacher explained every concept clearly and the labs were great.
+34,Data Structures,Spring 2024,1,Worst experience ever in Data Structures. Too much homework and no support from the instructor.
+35,Database Systems,Fall 2024,5,I loved Database Systems! The teacher explained every concept clearly and the labs were great.
+36,Digital Logic Design,Fall 2024,1,Worst experience ever in Digital Logic Design. Too much homework and no support from the instructor.
+38,Data Structures,Fall 2024,4,Great course! I learned a lot in Data Structures and the projects were fun.
+39,Machine Learning,Spring 2025,3,The Machine Learning course covers the standard syllabus. Class is held twice a week.
+40,Digital Logic Design,Spring 2024,3,Digital Logic Design has weekly quizzes and one midterm. The workload is moderate.
+42,Machine Learning,Spring 2024,5,The Machine Learning lectures were fantastic and the slides were really easy to understand.
+44,Computer Networks,Spring 2024,5,"Computer Networks is my favorite course so far, the lectures were engaging and well organized."
+46,Web Programming,Fall 2024,5,Amazing experience in Web Programming. The instructor was supportive and always answered questions.
+47,Algorithms,Fall 2024,5,Great course! I learned a lot in Algorithms and the projects were fun.
+48,Database Systems,Spring 2025,3,The Database Systems course covers the standard syllabus. Class is held twice a week.
+49,Web Programming,Spring 2024,3,The Web Programming course covers the standard syllabus. Class is held twice a week.
+50,Discrete Mathematics,Fall 2024,5,"Very happy with Discrete Mathematics. Fair exams, helpful TA and a wonderful learning environment."
+51,Operating Systems,Spring 2025,5,Operating Systems was an excellent course. The assignments were practical and very helpful.
+52,Machine Learning,Spring 2024,2,"Machine Learning was a waste of time, the slides were outdated and the labs were useless."
+53,Computer Networks,Spring 2025,4,Amazing experience in Computer Networks. The instructor was supportive and always answered questions.
+54,Web Programming,Fall 2025,1,Worst experience ever in Web Programming. Too much homework and no support from the instructor.
+55,Data Structures,Spring 2024,2,Bad grading and rude TAs made Data Structures really stressful.
+56,Machine Learning,Fall 2025,2,"The Machine Learning classes were awful, the pace was too fast and I felt completely lost."
+57,Machine Learning,Fall 2025,5,Amazing experience in Machine Learning. The instructor was supportive and always answered questions.
+58,Database Systems,Fall 2024,2,Very disappointing course. Database Systems had poor organization and confusing assignments.
+59,Web Programming,Fall 2024,3,Web Programming has weekly quizzes and one midterm. The workload is moderate.
+60,Software Engineering,Spring 2025,5,"Very happy with Software Engineering. Fair exams, helpful TA and a wonderful learning environment."
+62,Data Structures,Fall 2024,5,"Data Structures is my favorite course so far, the lectures were engaging and well organized."
+63,Web Programming,Spring 2024,4,Web Programming was an excellent course. The assignments were practical and very helpful.
+65,Algorithms,Fall 2025,5,"Very happy with Algorithms. Fair exams, helpful TA and a wonderful learning environment."
+68,Discrete Mathematics,Spring 2024,4,Amazing experience in Discrete Mathematics. The instructor was supportive and always answered questions.
+69,Database Systems,Fall 2025,5,"Database Systems is my favorite course so far, the lectures were engaging and well organized."
+74,Database Systems,Fall 2025,3,Database Systems has weekly quizzes and one midterm. The workload is moderate.
+77,Data Structures,Spring 2024,1,Data Structures was terrible. The lectures were boring and the syllabus was too heavy.
+78,Data Structures,Fall 2025,3,The Data Structures course covers the standard syllabus. Class is held twice a week.
+79,Algorithms,Fall 2024,2,I hated Algorithms. The exams were unfair and the teacher never explained anything properly.
+80,Digital Logic Design,Spring 2024,1,"The Digital Logic Design classes were awful, the pace was too fast and I felt completely lost."
+81,Digital Logic Design,Fall 2024,5,Amazing experience in Digital Logic Design. The instructor was supportive and always answered questions.
+84,Software Engineering,Spring 2025,1,Software Engineering was terrible. The lectures were boring and the syllabus was too heavy.
+86,Discrete Mathematics,Spring 2024,5,The Discrete Mathematics lectures were fantastic and the slides were really easy to understand.
+87,Computer Networks,Fall 2025,3,The Computer Networks course covers the standard syllabus. Class is held twice a week.
+88,Machine Learning,Spring 2025,5,Machine Learning was an excellent course. The assignments were practical and very helpful.
+89,Software Engineering,Fall 2024,4,Software Engineering was an excellent course. The assignments were practical and very helpful.
+91,Operating Systems,Spring 2025,5,Great course! I learned a lot in Operating Systems and the projects were fun.
+92,Machine Learning,Fall 2024,1,Very disappointing course. Machine Learning had poor organization and confusing assignments.
+93,Machine Learning,Fall 2025,5,Great course! I learned a lot in Machine Learning and the projects were fun.
+94,Computer Networks,Fall 2024,2,Bad grading and rude TAs made Computer Networks really stressful.
+95,Computer Networks,Spring 2024,5,Computer Networks was an excellent course. The assignments were practical and very helpful.
+98,Algorithms,Spring 2025,3,I took Algorithms in my third year. The exam had two sections and a final project.
+99,Algorithms,Fall 2025,3,"Algorithms was an average course. Some topics were fine, some were not."
+100,Discrete Mathematics,Spring 2024,3,"Discrete Mathematics was okay. Nothing special, but nothing terrible either."
+101,Digital Logic Design,Spring 2024,3,"Digital Logic Design was an average course. Some topics were fine, some were not."
+102,Database Systems,Fall 2025,4,Great course! I learned a lot in Database Systems and the projects were fun.
+104,Computer Networks,Fall 2024,3,Computer Networks has weekly quizzes and one midterm. The workload is moderate.
+108,Algorithms,Spring 2025,5,The Algorithms lectures were fantastic and the slides were really easy to understand.
+109,Digital Logic Design,Fall 2024,4,"Very happy with Digital Logic Design. Fair exams, helpful TA and a wonderful learning environment."
+111,Machine Learning,Spring 2025,1,Bad grading and rude TAs made Machine Learning really stressful.
+115,Computer Networks,Fall 2024,2,Very disappointing course. Computer Networks had poor organization and confusing assignments.
+117,Discrete Mathematics,Spring 2025,3,The Discrete Mathematics course covers the standard syllabus. Class is held twice a week.
+118,Web Programming,Fall 2024,3,I took Web Programming in my third year. The exam had two sections and a final project.
+121,Machine Learning,Fall 2024,5,"Very happy with Machine Learning. Fair exams, helpful TA and a wonderful learning environment."
+122,Operating Systems,Fall 2025,1,I hated Operating Systems. The exams were unfair and the teacher never explained anything properly.
+124,Algorithms,Fall 2024,3,I TOOK ALGORITHMS IN MY THIRD YEAR. THE EXAM HAD TWO SECTIONS AND A FINAL PROJECT.
+126,Algorithms,Spring 2024,3,Algorithms has weekly quizzes and one midterm. The workload is moderate.
+127,Digital Logic Design,Fall 2025,5,The Digital Logic Design lectures were fantastic and the slides were really easy to understand.
+128,Algorithms,Spring 2024,1,"The Algorithms classes were awful, the pace was too fast and I felt completely lost."
+131,Digital Logic Design,Spring 2025,1,"Digital Logic Design was a waste of time, the slides were outdated and the labs were useless."
+133,Digital Logic Design,Fall 2024,5,"Digital Logic Design is my favorite course so far, the lectures were engaging and well organized."
+134,Web Programming,Spring 2025,3,"Web Programming was an average course. Some topics were fine, some were not."
+135,Data Structures,Fall 2025,3,I took Data Structures in my third year. The exam had two sections and a final project.
+136,Computer Networks,Spring 2025,1,I hated Computer Networks. The exams were unfair and the teacher never explained anything properly.
+137,Database Systems,Spring 2024,1,"The Database Systems classes were awful, the pace was too fast and I felt completely lost."
+141,Database Systems,Spring 2025,2,I hated Database Systems. The exams were unfair and the teacher never explained anything properly.
+146,Web Programming,Fall 2024,5,The Web Programming lectures were fantastic and the slides were really easy to understand.
+147,Web Programming,Spring 2025,2,Bad grading and rude TAs made Web Programming really stressful.
+153,Database Systems,Spring 2025,1,Bad grading and rude TAs made Database Systems really stressful.
+154,Operating Systems,Fall 2025,1,Operating Systems was terrible. The lectures were boring and the syllabus was too heavy.
+155,Software Engineering,Spring 2024,5,I loved Software Engineering! The teacher explained every concept clearly and the labs were great.
+156,Discrete Mathematics,Spring 2024,2,Worst experience ever in Discrete Mathematics. Too much homework and no support from the instructor.
+158,Algorithms,Spring 2025,3,"Algorithms was okay. Nothing special, but nothing terrible either."
+161,Web Programming,Spring 2025,5,I loved Web Programming! The teacher explained every concept clearly and the labs were great.
+162,Database Systems,Spring 2024,1,"Database Systems was a waste of time, the slides were outdated and the labs were useless."
+163,Machine Learning,Fall 2025,3,Machine Learning has weekly quizzes and one midterm. The workload is moderate.
+164,Machine Learning,Spring 2025,3,I took Machine Learning in my third year. The exam had two sections and a final project.
+166,Machine Learning,Spring 2024,3,"Machine Learning was okay. Nothing special, but nothing terrible either."
+167,Digital Logic Design,Spring 2025,3,"Digital Logic Design was okay. Nothing special, but nothing terrible either."
+171,Database Systems,Fall 2025,1,Database Systems was terrible. The lectures were boring and the syllabus was too heavy.
+176,Software Engineering,Spring 2024,1,"The Software Engineering classes were awful, the pace was too fast and I felt completely lost."
+178,Computer Networks,Spring 2025,5,I loved Computer Networks! The teacher explained every concept clearly and the labs were great.
+181,Software Engineering,Fall 2024,1,Bad grading and rude TAs made Software Engineering really stressful.
+182,Computer Networks,Fall 2025,4,Great course! I learned a lot in Computer Networks and the projects were fun.
+183,Discrete Mathematics,Spring 2025,1,Bad grading and rude TAs made Discrete Mathematics really stressful.
+187,Discrete Mathematics,Fall 2024,3,Discrete Mathematics has weekly quizzes and one midterm. The workload is moderate.
+188,Data Structures,Fall 2024,5,"Very happy with Data Structures. Fair exams, helpful TA and a wonderful learning environment."
+195,Software Engineering,Fall 2025,5,Amazing experience in Software Engineering. The instructor was supportive and always answered questions.
+200,Operating Systems,Fall 2025,1,Very disappointing course. Operating Systems had poor organization and confusing assignments.
+203,Software Engineering,Fall 2024,3,"Software Engineering was okay. Nothing special, but nothing terrible either."
+205,Software Engineering,Spring 2024,4,"SOFTWARE ENGINEERING IS MY FAVORITE COURSE SO FAR, THE LECTURES WERE ENGAGING AND WELL ORGANIZED."
+208,Software Engineering,Fall 2024,3,Software Engineering has weekly quizzes and one midterm. The workload is moderate.
+212,Software Engineering,Fall 2025,3,"Software Engineering was an average course. Some topics were fine, some were not."
+213,Data Structures,Spring 2024,2,Very disappointing course. Data Structures had poor organization and confusing assignments.
+216,Database Systems,Spring 2024,3,"Database Systems was an average course. Some topics were fine, some were not."
+217,Operating Systems,Fall 2025,3,"Operating Systems was okay. Nothing special, but nothing terrible either."
+227,Machine Learning,Spring 2025,5,I loved Machine Learning! The teacher explained every concept clearly and the labs were great.
+228,Operating Systems,Spring 2024,3,"Operating Systems was an average course. Some topics were fine, some were not."
+229,Computer Networks,Fall 2025,1,"The Computer Networks classes were awful, the pace was too fast and I felt completely lost."
+230,Operating Systems,Fall 2025,4,"Very happy with Operating Systems. Fair exams, helpful TA and a wonderful learning environment."
+239,Operating Systems,Spring 2024,1,Worst experience ever in Operating Systems. Too much homework and no support from the instructor.
+242,Operating Systems,Spring 2025,2,"Operating Systems was a waste of time, the slides were outdated and the labs were useless."
+243,Computer Networks,Spring 2024,5,"Very happy with Computer Networks. Fair exams, helpful TA and a wonderful learning environment."
+256,Database Systems,Spring 2025,1,Worst experience ever in Database Systems. Too much homework and no support from the instructor.
+261,Data Structures,Fall 2025,1,"The Data Structures classes were awful, the pace was too fast and I felt completely lost."
+271,Machine Learning,Fall 2024,1,Machine Learning was terrible. The lectures were boring and the syllabus was too heavy.
+272,Web Programming,Spring 2025,2,"Web Programming was a waste of time, the slides were outdated and the labs were useless."
+274,Database Systems,Fall 2024,4,"Very happy with Database Systems. Fair exams, helpful TA and a wonderful learning environment."
+278,Database Systems,Fall 2025,5,Amazing experience in Database Systems. The instructor was supportive and always answered questions.
+279,Web Programming,Fall 2024,2,Web Programming was terrible. The lectures were boring and the syllabus was too heavy.
+282,Data Structures,Spring 2025,1,"Data Structures was a waste of time, the slides were outdated and the labs were useless."
+283,Algorithms,Fall 2024,2,Very disappointing course. Algorithms had poor organization and confusing assignments.
+285,Software Engineering,Spring 2025,3,The Software Engineering course covers the standard syllabus. Class is held twice a week.
+292,Web Programming,Fall 2024,5,"Web Programming is my favorite course so far, the lectures were engaging and well organized."
+295,Operating Systems,Fall 2025,5,OPERATING SYSTEMS WAS AN EXCELLENT COURSE. THE ASSIGNMENTS WERE PRACTICAL AND VERY HELPFUL.
+296,Digital Logic Design,Spring 2024,1,Digital Logic Design was terrible. The lectures were boring and the syllabus was too heavy.
+297,Discrete Mathematics,Fall 2024,1,"The Discrete Mathematics classes were awful, the pace was too fast and I felt completely lost."

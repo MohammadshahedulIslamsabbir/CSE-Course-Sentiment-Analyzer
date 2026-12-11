@@ -1,0 +1,147 @@
+review_id,course,semester,rating,reviews,negative_score,neutral_score,positive_score,compound_score,sentiment
+1,Algorithms,Spring 2024,4,amazing experience in algorithms. the instructor was supportive and always answered questions.,0.0,0.625,0.375,0.7184,Positive
+2,Digital Logic Design,Spring 2024,4,i loved digital logic design! the teacher explained every concept clearly and the labs were great.,0.0,0.522,0.478,0.8999,Positive
+3,Software Engineering,Spring 2025,5,the software engineering lectures were fantastic and the slides were really easy to understand.,0.0,0.639,0.361,0.7778,Positive
+4,Data Structures,Fall 2024,1,i hated data structures. the exams were unfair and the teacher never explained anything properly.,0.378,0.622,0.0,-0.8074,Negative
+5,Machine Learning,Spring 2024,4,"machine learning is my favorite course so far, the lectures were engaging and well organized.",0.0,0.615,0.385,0.7579,Positive
+6,Discrete Mathematics,Spring 2025,2,"discrete mathematics was a waste of time, the slides were outdated and the labs were useless.",0.301,0.699,0.0,-0.6808,Negative
+9,Operating Systems,Fall 2024,2,"the operating systems classes were awful, the pace was too fast and i felt completely lost.",0.301,0.699,0.0,-0.6801,Negative
+10,Software Engineering,Fall 2024,1,i hated software engineering. the exams were unfair and the teacher never explained anything properly.,0.378,0.622,0.0,-0.8074,Negative
+11,Machine Learning,Spring 2024,3,"machine learning was an average course. some topics were fine, some were not.",0.0,0.87,0.13,0.2023,Positive
+12,Operating Systems,Fall 2025,3,operating systems has weekly quizzes and one midterm. the workload is moderate.,0.0,1.0,0.0,0.0,Neutral
+13,Discrete Mathematics,Fall 2025,4,discrete mathematics was an excellent course. the assignments were practical and very helpful.,0.0,0.618,0.382,0.7778,Positive
+14,Digital Logic Design,Spring 2024,4,digital logic design was an excellent course. the assignments were practical and very helpful.,0.0,0.639,0.361,0.7778,Positive
+15,Algorithms,Fall 2025,5,algorithms was an excellent course. the assignments were practical and very helpful.,0.0,0.595,0.405,0.7778,Positive
+16,Software Engineering,Spring 2025,4,great course! i learned a lot in software engineering and the projects were fun.,0.0,0.565,0.435,0.8268,Positive
+18,Software Engineering,Fall 2024,2,worst experience ever in software engineering. too much homework and no support from the instructor.,0.3,0.571,0.129,-0.5574,Negative
+19,Database Systems,Fall 2025,5,database systems was an excellent course. the assignments were practical and very helpful.,0.0,0.618,0.382,0.7778,Positive
+20,Data Structures,Spring 2024,5,amazing experience in data structures. the instructor was supportive and always answered questions.,0.0,0.647,0.353,0.7184,Positive
+21,Algorithms,Fall 2025,2,bad grading and rude tas made algorithms really stressful.,0.627,0.373,0.0,-0.8777,Negative
+23,Computer Networks,Fall 2025,5,the computer networks lectures were fantastic and the slides were really easy to understand.,0.0,0.639,0.361,0.7778,Positive
+24,Algorithms,Spring 2024,5,i loved algorithms! the teacher explained every concept clearly and the labs were great.,0.0,0.476,0.524,0.8999,Positive
+25,Algorithms,Spring 2024,1,algorithms was terrible. the lectures were boring and the syllabus was too heavy.,0.329,0.671,0.0,-0.6597,Negative
+27,Operating Systems,Spring 2025,3,i took operating systems in my third year. the exam had two sections and a final project.,0.0,1.0,0.0,0.0,Neutral
+28,Web Programming,Spring 2025,5,"very happy with web programming. fair exams, helpful ta and a wonderful learning environment.",0.0,0.413,0.587,0.9152,Positive
+30,Discrete Mathematics,Spring 2024,5,i loved discrete mathematics! the teacher explained every concept clearly and the labs were great.,0.0,0.5,0.5,0.8999,Positive
+31,Algorithms,Fall 2025,3,the algorithms course covers the standard syllabus. class is held twice a week.,0.0,1.0,0.0,0.0,Neutral
+32,Data Structures,Fall 2025,5,i loved data structures! the teacher explained every concept clearly and the labs were great.,0.0,0.5,0.5,0.8999,Positive
+34,Data Structures,Spring 2024,1,worst experience ever in data structures. too much homework and no support from the instructor.,0.3,0.571,0.129,-0.5574,Negative
+35,Database Systems,Fall 2024,5,i loved database systems! the teacher explained every concept clearly and the labs were great.,0.0,0.5,0.5,0.8999,Positive
+36,Digital Logic Design,Fall 2024,1,worst experience ever in digital logic design. too much homework and no support from the instructor.,0.286,0.591,0.123,-0.5574,Negative
+38,Data Structures,Fall 2024,4,great course! i learned a lot in data structures and the projects were fun.,0.0,0.565,0.435,0.8268,Positive
+39,Machine Learning,Spring 2025,3,the machine learning course covers the standard syllabus. class is held twice a week.,0.0,1.0,0.0,0.0,Neutral
+40,Digital Logic Design,Spring 2024,3,digital logic design has weekly quizzes and one midterm. the workload is moderate.,0.0,1.0,0.0,0.0,Neutral
+42,Machine Learning,Spring 2024,5,the machine learning lectures were fantastic and the slides were really easy to understand.,0.0,0.639,0.361,0.7778,Positive
+44,Computer Networks,Spring 2024,5,"computer networks is my favorite course so far, the lectures were engaging and well organized.",0.0,0.615,0.385,0.7579,Positive
+46,Web Programming,Fall 2024,5,amazing experience in web programming. the instructor was supportive and always answered questions.,0.0,0.647,0.353,0.7184,Positive
+47,Algorithms,Fall 2024,5,great course! i learned a lot in algorithms and the projects were fun.,0.0,0.539,0.461,0.8268,Positive
+48,Database Systems,Spring 2025,3,the database systems course covers the standard syllabus. class is held twice a week.,0.0,1.0,0.0,0.0,Neutral
+49,Web Programming,Spring 2024,3,the web programming course covers the standard syllabus. class is held twice a week.,0.0,1.0,0.0,0.0,Neutral
+50,Discrete Mathematics,Fall 2024,5,"very happy with discrete mathematics. fair exams, helpful ta and a wonderful learning environment.",0.0,0.413,0.587,0.9152,Positive
+51,Operating Systems,Spring 2025,5,operating systems was an excellent course. the assignments were practical and very helpful.,0.0,0.618,0.382,0.7778,Positive
+52,Machine Learning,Spring 2024,2,"machine learning was a waste of time, the slides were outdated and the labs were useless.",0.301,0.699,0.0,-0.6808,Negative
+53,Computer Networks,Spring 2025,4,amazing experience in computer networks. the instructor was supportive and always answered questions.,0.0,0.647,0.353,0.7184,Positive
+54,Web Programming,Fall 2025,1,worst experience ever in web programming. too much homework and no support from the instructor.,0.3,0.571,0.129,-0.5574,Negative
+55,Data Structures,Spring 2024,2,bad grading and rude tas made data structures really stressful.,0.59,0.41,0.0,-0.8777,Negative
+56,Machine Learning,Fall 2025,2,"the machine learning classes were awful, the pace was too fast and i felt completely lost.",0.301,0.699,0.0,-0.6801,Negative
+57,Machine Learning,Fall 2025,5,amazing experience in machine learning. the instructor was supportive and always answered questions.,0.0,0.647,0.353,0.7184,Positive
+58,Database Systems,Fall 2024,2,very disappointing course. database systems had poor organization and confusing assignments.,0.515,0.485,0.0,-0.8173,Negative
+59,Web Programming,Fall 2024,3,web programming has weekly quizzes and one midterm. the workload is moderate.,0.0,1.0,0.0,0.0,Neutral
+60,Software Engineering,Spring 2025,5,"very happy with software engineering. fair exams, helpful ta and a wonderful learning environment.",0.0,0.413,0.587,0.9152,Positive
+62,Data Structures,Fall 2024,5,"data structures is my favorite course so far, the lectures were engaging and well organized.",0.0,0.615,0.385,0.7579,Positive
+63,Web Programming,Spring 2024,4,web programming was an excellent course. the assignments were practical and very helpful.,0.0,0.618,0.382,0.7778,Positive
+65,Algorithms,Fall 2025,5,"very happy with algorithms. fair exams, helpful ta and a wonderful learning environment.",0.0,0.385,0.615,0.9152,Positive
+68,Discrete Mathematics,Spring 2024,4,amazing experience in discrete mathematics. the instructor was supportive and always answered questions.,0.0,0.647,0.353,0.7184,Positive
+69,Database Systems,Fall 2025,5,"database systems is my favorite course so far, the lectures were engaging and well organized.",0.0,0.615,0.385,0.7579,Positive
+74,Database Systems,Fall 2025,3,database systems has weekly quizzes and one midterm. the workload is moderate.,0.0,1.0,0.0,0.0,Neutral
+77,Data Structures,Spring 2024,1,data structures was terrible. the lectures were boring and the syllabus was too heavy.,0.31,0.69,0.0,-0.6597,Negative
+78,Data Structures,Fall 2025,3,the data structures course covers the standard syllabus. class is held twice a week.,0.0,1.0,0.0,0.0,Neutral
+79,Algorithms,Fall 2024,2,i hated algorithms. the exams were unfair and the teacher never explained anything properly.,0.399,0.601,0.0,-0.8074,Negative
+80,Digital Logic Design,Spring 2024,1,"the digital logic design classes were awful, the pace was too fast and i felt completely lost.",0.285,0.715,0.0,-0.6801,Negative
+81,Digital Logic Design,Fall 2024,5,amazing experience in digital logic design. the instructor was supportive and always answered questions.,0.0,0.667,0.333,0.7184,Positive
+84,Software Engineering,Spring 2025,1,software engineering was terrible. the lectures were boring and the syllabus was too heavy.,0.31,0.69,0.0,-0.6597,Negative
+86,Discrete Mathematics,Spring 2024,5,the discrete mathematics lectures were fantastic and the slides were really easy to understand.,0.0,0.639,0.361,0.7778,Positive
+87,Computer Networks,Fall 2025,3,the computer networks course covers the standard syllabus. class is held twice a week.,0.0,1.0,0.0,0.0,Neutral
+88,Machine Learning,Spring 2025,5,machine learning was an excellent course. the assignments were practical and very helpful.,0.0,0.618,0.382,0.7778,Positive
+89,Software Engineering,Fall 2024,4,software engineering was an excellent course. the assignments were practical and very helpful.,0.0,0.618,0.382,0.7778,Positive
+91,Operating Systems,Spring 2025,5,great course! i learned a lot in operating systems and the projects were fun.,0.0,0.565,0.435,0.8268,Positive
+92,Machine Learning,Fall 2024,1,very disappointing course. machine learning had poor organization and confusing assignments.,0.515,0.485,0.0,-0.8173,Negative
+93,Machine Learning,Fall 2025,5,great course! i learned a lot in machine learning and the projects were fun.,0.0,0.565,0.435,0.8268,Positive
+94,Computer Networks,Fall 2024,2,bad grading and rude tas made computer networks really stressful.,0.59,0.41,0.0,-0.8777,Negative
+95,Computer Networks,Spring 2024,5,computer networks was an excellent course. the assignments were practical and very helpful.,0.0,0.618,0.382,0.7778,Positive
+98,Algorithms,Spring 2025,3,i took algorithms in my third year. the exam had two sections and a final project.,0.0,1.0,0.0,0.0,Neutral
+99,Algorithms,Fall 2025,3,"algorithms was an average course. some topics were fine, some were not.",0.0,0.859,0.141,0.2023,Positive
+100,Discrete Mathematics,Spring 2024,3,"discrete mathematics was okay. nothing special, but nothing terrible either.",0.121,0.522,0.357,0.4857,Positive
+101,Digital Logic Design,Spring 2024,3,"digital logic design was an average course. some topics were fine, some were not.",0.0,0.878,0.122,0.2023,Positive
+102,Database Systems,Fall 2025,4,great course! i learned a lot in database systems and the projects were fun.,0.0,0.565,0.435,0.8268,Positive
+104,Computer Networks,Fall 2024,3,computer networks has weekly quizzes and one midterm. the workload is moderate.,0.0,1.0,0.0,0.0,Neutral
+108,Algorithms,Spring 2025,5,the algorithms lectures were fantastic and the slides were really easy to understand.,0.0,0.618,0.382,0.7778,Positive
+109,Digital Logic Design,Fall 2024,4,"very happy with digital logic design. fair exams, helpful ta and a wonderful learning environment.",0.0,0.439,0.561,0.9152,Positive
+111,Machine Learning,Spring 2025,1,bad grading and rude tas made machine learning really stressful.,0.59,0.41,0.0,-0.8777,Negative
+115,Computer Networks,Fall 2024,2,very disappointing course. computer networks had poor organization and confusing assignments.,0.515,0.485,0.0,-0.8173,Negative
+117,Discrete Mathematics,Spring 2025,3,the discrete mathematics course covers the standard syllabus. class is held twice a week.,0.0,1.0,0.0,0.0,Neutral
+118,Web Programming,Fall 2024,3,i took web programming in my third year. the exam had two sections and a final project.,0.0,1.0,0.0,0.0,Neutral
+121,Machine Learning,Fall 2024,5,"very happy with machine learning. fair exams, helpful ta and a wonderful learning environment.",0.0,0.413,0.587,0.9152,Positive
+122,Operating Systems,Fall 2025,1,i hated operating systems. the exams were unfair and the teacher never explained anything properly.,0.378,0.622,0.0,-0.8074,Negative
+124,Algorithms,Fall 2024,3,i took algorithms in my third year. the exam had two sections and a final project.,0.0,1.0,0.0,0.0,Neutral
+126,Algorithms,Spring 2024,3,algorithms has weekly quizzes and one midterm. the workload is moderate.,0.0,1.0,0.0,0.0,Neutral
+127,Digital Logic Design,Fall 2025,5,the digital logic design lectures were fantastic and the slides were really easy to understand.,0.0,0.657,0.343,0.7778,Positive
+128,Algorithms,Spring 2024,1,"the algorithms classes were awful, the pace was too fast and i felt completely lost.",0.318,0.682,0.0,-0.6801,Negative
+131,Digital Logic Design,Spring 2025,1,"digital logic design was a waste of time, the slides were outdated and the labs were useless.",0.286,0.714,0.0,-0.6808,Negative
+133,Digital Logic Design,Fall 2024,5,"digital logic design is my favorite course so far, the lectures were engaging and well organized.",0.0,0.634,0.366,0.7579,Positive
+134,Web Programming,Spring 2025,3,"web programming was an average course. some topics were fine, some were not.",0.0,0.87,0.13,0.2023,Positive
+135,Data Structures,Fall 2025,3,i took data structures in my third year. the exam had two sections and a final project.,0.0,1.0,0.0,0.0,Neutral
+136,Computer Networks,Spring 2025,1,i hated computer networks. the exams were unfair and the teacher never explained anything properly.,0.378,0.622,0.0,-0.8074,Negative
+137,Database Systems,Spring 2024,1,"the database systems classes were awful, the pace was too fast and i felt completely lost.",0.301,0.699,0.0,-0.6801,Negative
+141,Database Systems,Spring 2025,2,i hated database systems. the exams were unfair and the teacher never explained anything properly.,0.378,0.622,0.0,-0.8074,Negative
+146,Web Programming,Fall 2024,5,the web programming lectures were fantastic and the slides were really easy to understand.,0.0,0.639,0.361,0.7778,Positive
+147,Web Programming,Spring 2025,2,bad grading and rude tas made web programming really stressful.,0.59,0.41,0.0,-0.8777,Negative
+153,Database Systems,Spring 2025,1,bad grading and rude tas made database systems really stressful.,0.59,0.41,0.0,-0.8777,Negative
+154,Operating Systems,Fall 2025,1,operating systems was terrible. the lectures were boring and the syllabus was too heavy.,0.31,0.69,0.0,-0.6597,Negative
+155,Software Engineering,Spring 2024,5,i loved software engineering! the teacher explained every concept clearly and the labs were great.,0.0,0.5,0.5,0.8999,Positive
+156,Discrete Mathematics,Spring 2024,2,worst experience ever in discrete mathematics. too much homework and no support from the instructor.,0.3,0.571,0.129,-0.5574,Negative
+158,Algorithms,Spring 2025,3,"algorithms was okay. nothing special, but nothing terrible either.",0.131,0.483,0.385,0.4857,Positive
+161,Web Programming,Spring 2025,5,i loved web programming! the teacher explained every concept clearly and the labs were great.,0.0,0.5,0.5,0.8999,Positive
+162,Database Systems,Spring 2024,1,"database systems was a waste of time, the slides were outdated and the labs were useless.",0.301,0.699,0.0,-0.6808,Negative
+163,Machine Learning,Fall 2025,3,machine learning has weekly quizzes and one midterm. the workload is moderate.,0.0,1.0,0.0,0.0,Neutral
+164,Machine Learning,Spring 2025,3,i took machine learning in my third year. the exam had two sections and a final project.,0.0,1.0,0.0,0.0,Neutral
+166,Machine Learning,Spring 2024,3,"machine learning was okay. nothing special, but nothing terrible either.",0.121,0.522,0.357,0.4857,Positive
+167,Digital Logic Design,Spring 2025,3,"digital logic design was okay. nothing special, but nothing terrible either.",0.113,0.555,0.332,0.4857,Positive
+171,Database Systems,Fall 2025,1,database systems was terrible. the lectures were boring and the syllabus was too heavy.,0.31,0.69,0.0,-0.6597,Negative
+176,Software Engineering,Spring 2024,1,"the software engineering classes were awful, the pace was too fast and i felt completely lost.",0.301,0.699,0.0,-0.6801,Negative
+178,Computer Networks,Spring 2025,5,i loved computer networks! the teacher explained every concept clearly and the labs were great.,0.0,0.5,0.5,0.8999,Positive
+181,Software Engineering,Fall 2024,1,bad grading and rude tas made software engineering really stressful.,0.59,0.41,0.0,-0.8777,Negative
+182,Computer Networks,Fall 2025,4,great course! i learned a lot in computer networks and the projects were fun.,0.0,0.565,0.435,0.8268,Positive
+183,Discrete Mathematics,Spring 2025,1,bad grading and rude tas made discrete mathematics really stressful.,0.59,0.41,0.0,-0.8777,Negative
+187,Discrete Mathematics,Fall 2024,3,discrete mathematics has weekly quizzes and one midterm. the workload is moderate.,0.0,1.0,0.0,0.0,Neutral
+188,Data Structures,Fall 2024,5,"very happy with data structures. fair exams, helpful ta and a wonderful learning environment.",0.0,0.413,0.587,0.9152,Positive
+195,Software Engineering,Fall 2025,5,amazing experience in software engineering. the instructor was supportive and always answered questions.,0.0,0.647,0.353,0.7184,Positive
+200,Operating Systems,Fall 2025,1,very disappointing course. operating systems had poor organization and confusing assignments.,0.515,0.485,0.0,-0.8173,Negative
+203,Software Engineering,Fall 2024,3,"software engineering was okay. nothing special, but nothing terrible either.",0.121,0.522,0.357,0.4857,Positive
+205,Software Engineering,Spring 2024,4,"software engineering is my favorite course so far, the lectures were engaging and well organized.",0.0,0.615,0.385,0.7579,Positive
+208,Software Engineering,Fall 2024,3,software engineering has weekly quizzes and one midterm. the workload is moderate.,0.0,1.0,0.0,0.0,Neutral
+212,Software Engineering,Fall 2025,3,"software engineering was an average course. some topics were fine, some were not.",0.0,0.87,0.13,0.2023,Positive
+213,Data Structures,Spring 2024,2,very disappointing course. data structures had poor organization and confusing assignments.,0.515,0.485,0.0,-0.8173,Negative
+216,Database Systems,Spring 2024,3,"database systems was an average course. some topics were fine, some were not.",0.0,0.87,0.13,0.2023,Positive
+217,Operating Systems,Fall 2025,3,"operating systems was okay. nothing special, but nothing terrible either.",0.121,0.522,0.357,0.4857,Positive
+227,Machine Learning,Spring 2025,5,i loved machine learning! the teacher explained every concept clearly and the labs were great.,0.0,0.5,0.5,0.8999,Positive
+228,Operating Systems,Spring 2024,3,"operating systems was an average course. some topics were fine, some were not.",0.0,0.87,0.13,0.2023,Positive
+229,Computer Networks,Fall 2025,1,"the computer networks classes were awful, the pace was too fast and i felt completely lost.",0.301,0.699,0.0,-0.6801,Negative
+230,Operating Systems,Fall 2025,4,"very happy with operating systems. fair exams, helpful ta and a wonderful learning environment.",0.0,0.413,0.587,0.9152,Positive
+239,Operating Systems,Spring 2024,1,worst experience ever in operating systems. too much homework and no support from the instructor.,0.3,0.571,0.129,-0.5574,Negative
+242,Operating Systems,Spring 2025,2,"operating systems was a waste of time, the slides were outdated and the labs were useless.",0.301,0.699,0.0,-0.6808,Negative
+243,Computer Networks,Spring 2024,5,"very happy with computer networks. fair exams, helpful ta and a wonderful learning environment.",0.0,0.413,0.587,0.9152,Positive
+256,Database Systems,Spring 2025,1,worst experience ever in database systems. too much homework and no support from the instructor.,0.3,0.571,0.129,-0.5574,Negative
+261,Data Structures,Fall 2025,1,"the data structures classes were awful, the pace was too fast and i felt completely lost.",0.301,0.699,0.0,-0.6801,Negative
+271,Machine Learning,Fall 2024,1,machine learning was terrible. the lectures were boring and the syllabus was too heavy.,0.31,0.69,0.0,-0.6597,Negative
+272,Web Programming,Spring 2025,2,"web programming was a waste of time, the slides were outdated and the labs were useless.",0.301,0.699,0.0,-0.6808,Negative
+274,Database Systems,Fall 2024,4,"very happy with database systems. fair exams, helpful ta and a wonderful learning environment.",0.0,0.413,0.587,0.9152,Positive
+278,Database Systems,Fall 2025,5,amazing experience in database systems. the instructor was supportive and always answered questions.,0.0,0.647,0.353,0.7184,Positive
+279,Web Programming,Fall 2024,2,web programming was terrible. the lectures were boring and the syllabus was too heavy.,0.31,0.69,0.0,-0.6597,Negative
+282,Data Structures,Spring 2025,1,"data structures was a waste of time, the slides were outdated and the labs were useless.",0.301,0.699,0.0,-0.6808,Negative
+283,Algorithms,Fall 2024,2,very disappointing course. algorithms had poor organization and confusing assignments.,0.548,0.452,0.0,-0.8173,Negative
+285,Software Engineering,Spring 2025,3,the software engineering course covers the standard syllabus. class is held twice a week.,0.0,1.0,0.0,0.0,Neutral
+292,Web Programming,Fall 2024,5,"web programming is my favorite course so far, the lectures were engaging and well organized.",0.0,0.615,0.385,0.7579,Positive
+295,Operating Systems,Fall 2025,5,operating systems was an excellent course. the assignments were practical and very helpful.,0.0,0.618,0.382,0.7778,Positive
+296,Digital Logic Design,Spring 2024,1,digital logic design was terrible. the lectures were boring and the syllabus was too heavy.,0.293,0.707,0.0,-0.6597,Negative
+297,Discrete Mathematics,Fall 2024,1,"the discrete mathematics classes were awful, the pace was too fast and i felt completely lost.",0.301,0.699,0.0,-0.6801,Negative
