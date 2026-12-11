@@ -14,7 +14,7 @@ st.set_page_config(
 
 sia = SentimentIntensityAnalyzer()
 
-file_path = "F:/python project/output/sentiment_analyzed_course_reviews.csv"
+file_path = "output/sentiment_analyzed_course_reviews.csv"
 df = pd.read_csv(file_path)
 
 if "page" not in st.session_state:
